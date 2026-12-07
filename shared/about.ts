@@ -3,6 +3,10 @@ import { ABOUT_BATCH3 } from './about-batch3.ts'
 /** Longer write-ups per game slug. Each entry is a list of short paragraphs. */
 export const ABOUT: Record<string, string[]> = {
   ...ABOUT_BATCH3,
+  hiddeno: [
+    'Create a room and share its invite link. Everyone joins from their own browser. Each round, choose O (yes) or X (no), then guess the number of players who chose O, including yourself.',
+    'The round reveals the total number of O answers. Individual answers are not shown directly to the other players. The basic game is available in English and Korean without an account.',
+  ],
   codenames: [
     'Twenty-five word cards are laid out in a grid. Each team has a spymaster who secretly knows which words belong to their agents, which are innocent bystanders, and which single word is the assassin. On their turn, the spymaster says exactly one word and one number — “Ocean, 3” — and their team debates which cards they meant.',
     'The magic is in the trade-off between ambitious clues that cover many words and safe clues that cover one. Guess the assassin and you lose instantly.',
